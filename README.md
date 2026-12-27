@@ -1,5 +1,5 @@
 ### Hello 👋
-Oussama Makhlouk, currently software engineer @ Oracle, with a passion for databases, compilers, Java, Golang, and competitive programming.
+Oussama Makhlouk, currently software engineer @ Oracle, with a passion for databases, compilers and competitive programming.
 
 ## 🌍 Let's connect
 <p align="center">
